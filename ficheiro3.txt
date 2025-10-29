@@ -1,1 +1,3 @@
 E este é o último dos ficheiros....
+
+Estou a alterar o ficheiro 3
